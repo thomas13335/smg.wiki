@@ -8,4 +8,3 @@ This code generator creates source code from state transition rules. Rule syntax
     guard enter when s(b)
       call entered
 
-Requires the [Coco/R](http://www.ssw.uni-linz.ac.at/Coco/) compiler generator to build.
