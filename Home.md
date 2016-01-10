@@ -7,3 +7,5 @@ This code generator creates source code from state transition rules. Rule syntax
 
     guard enter when s(b)
       call entered
+
+Requires the Coco/R compiler generator to build.
