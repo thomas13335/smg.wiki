@@ -8,3 +8,4 @@ This code generator creates source code from state transition rules. Rule syntax
     guard enter when s(b)
       call entered
 
+This utility is part of the [Cube256](https://cube256.com) project.
